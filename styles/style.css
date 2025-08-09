@@ -1,0 +1,69 @@
+
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+nav h2{
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.mary{
+ color: #FD6E0A;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 0px 200px 0px 200px;
+    
+}
+ul{
+    display: flex;
+    align-items: center;
+   
+}
+ul li{
+    list-style: none;
+    font-size: 20px;
+     margin-right: 45px;
+    
+  
+}
+.underline{
+ text-decoration:none ;
+ color: #474747;
+}
+.btn{
+    
+    padding: 15px 25px;
+    background-color: #FD6E0A;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 800px;
+    font-size: 20px;
+}
+.banner-greding{
+    font-size: 45px;
+    font-weight: 500;
+}
+.banner-title{
+    font-size: 85px;
+    font-weight: bold;
+}
+.banner-contant{
+    max-width: 580px;
+}
+.propic{
+    width: 584px;
+}
+.banner{
+    display: flex;
+    justify-content: space-between;
+}
